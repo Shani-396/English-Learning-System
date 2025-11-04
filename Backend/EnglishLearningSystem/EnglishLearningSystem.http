@@ -1,0 +1,6 @@
+@EnglishLearningSystem_HostAddress = http://localhost:5076
+
+GET {{EnglishLearningSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
